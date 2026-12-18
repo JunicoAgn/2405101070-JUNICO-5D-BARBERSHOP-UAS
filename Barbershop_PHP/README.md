@@ -1,12 +1,12 @@
 # Pengumpulan UAS Pemrograman Web Dasar
 
 # Identitas Mahasiswa
-Nama: Junico Agnesia Perdana Kusuma
-NIM: 2405101070
-Kelas: 5D
-Program Studi: Teknik Informatika
-Mata Kuliah: Pemrograman Web Dasar
-Tahun Akademik: 2026
+- Nama: Junico Agnesia Perdana Kusuma
+- NIM: 2405101070
+- Kelas: 5D
+- Program Studi: Teknik Informatika
+- Mata Kuliah: Pemrograman Web Dasar
+- Tahun Akademik: 2026
 
 # Deskripsi
 Repository ini berisi source code, dokumentasi hasil pengerjaan Ujian Akhir Semester (UAS) mata kuliah Pemrograman Web Dasar.
