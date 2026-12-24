@@ -1,0 +1,228 @@
+/* ===== Login Admin - Heaven Cut  ===== */
+
+.adm-body {
+  min-height: 100vh;
+  background-color: #0f0f10;
+}
+
+.adm-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  position: relative;
+  background:
+    linear-gradient(rgba(15, 15, 16, 0.9), rgba(15, 15, 16, 0.96)),
+    url('../images/alat.avif') center / cover no-repeat;
+}
+
+/* garis emas tipis di tepi atas halaman */
+.adm-wrap::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #c8913b, transparent);
+}
+
+.adm-kartu {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  background-color: rgba(26, 26, 28, 0.92);
+  border: 1px solid #3a3226;
+  padding: 44px 36px 32px;
+  position: relative;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+}
+
+/* sudut emas */
+.adm-kartu::before,
+.adm-kartu::after {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #c8913b;
+}
+
+.adm-kartu::before {
+  top: -2px;
+  left: -2px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.adm-kartu::after {
+  bottom: -2px;
+  right: -2px;
+  border-left: none;
+  border-top: none;
+}
+
+.adm-ikon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c8913b;
+  border: 1px solid #c8913b;
+  background-color: rgba(200, 145, 59, 0.08);
+  transform: rotate(45deg);
+}
+
+.adm-ikon svg {
+  transform: rotate(-45deg);
+}
+
+.adm-ikon {
+  margin-bottom: 28px;
+  margin-top: 6px;
+}
+
+.adm-label {
+  color: #c8913b;
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.adm-kartu h1 {
+  font-size: 44px;
+  line-height: 1.1;
+  margin-top: 4px;
+}
+
+.adm-sub {
+  color: #999;
+  font-size: 14px;
+  margin: 4px 0 18px;
+}
+
+.adm-pesan {
+  font-size: 14px;
+  color: #f08a84;
+  margin-bottom: 10px;
+}
+
+.adm-pesan:empty {
+  display: none;
+}
+
+.adm-pesan.error {
+  background-color: rgba(179, 38, 30, 0.14);
+  border: 1px solid #b3261e;
+  padding: 9px 12px;
+}
+
+.adm-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.adm-field {
+  position: relative;
+}
+
+.adm-field > svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #c8913b;
+  pointer-events: none;
+}
+
+.adm-field input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 15px;
+  color: white;
+  background-color: #0f0f10;
+  border: 1px solid #3a3226;
+  padding: 15px 14px 15px 44px;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.adm-field input:focus {
+  outline: none;
+  border-color: #c8913b;
+  box-shadow: 0 0 0 3px rgba(200, 145, 59, 0.18);
+}
+
+.adm-lihat {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #c8913b;
+  font-family: inherit;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.adm-lihat:hover {
+  color: white;
+}
+
+.adm-field:has(.adm-lihat) input {
+  padding-right: 90px;
+}
+
+.adm-tombol {
+  margin-top: 6px;
+  padding: 15px;
+  background-color: #c8913b;
+  color: #0f0f10;
+  border: 2px solid #c8913b;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.adm-tombol:hover {
+  background-color: transparent;
+  color: #c8913b;
+}
+
+.adm-kembali {
+  display: inline-block;
+  margin-top: 22px;
+  font-size: 13px;
+  color: #b99a62;
+  transition: 0.25s;
+}
+
+.adm-kembali:hover {
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .adm-kartu {
+    padding: 36px 22px 26px;
+  }
+
+  .adm-kartu h1 {
+    font-size: 36px;
+  }
+
+  .adm-field input {
+    font-size: 16px; /* cegah zoom otomatis di iPhone */
+  }
+}
