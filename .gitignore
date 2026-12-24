@@ -1,0 +1,15 @@
+# file sistem / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# file sementara
+*.log
+*.tmp
+*.bak
+
+# kredensial rahasia
+.env
+config/db.local.php
